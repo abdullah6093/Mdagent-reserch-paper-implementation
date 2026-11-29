@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": "custom_1",
+    "context": "Neurology outpatient evaluation.",
+    "question": "A 32-year-old woman presents with episodes of unilateral throbbing headache accompanied by nausea, photophobia, and visual aura lasting 20 minutes prior to pain onset. Which first-line abortive therapy is most appropriate?",
+    "options": {
+      "A": "Sumatriptan",
+      "B": "Propranolol",
+      "C": "Topiramate",
+      "D": "Amitriptyline"
+    },
+    "answer": "A"
+  },
+  {
+    "id": "custom_2",
+    "context": "Pulmonology acute care.",
+    "question": "A 55-year-old man with a 40-pack-year smoking history presents with sudden right-sided pleuritic chest pain and dyspnea. Chest radiograph shows a visceral pleural line with absent peripheral lung markings. What is the diagnosis?",
+    "options": {
+      "A": "Pleural effusion",
+      "B": "Secondary spontaneous pneumothorax",
+      "C": "Lobar pneumonia",
+      "D": "Pulmonary embolism"
+    },
+    "answer": "B"
+  }
+]
